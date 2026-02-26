@@ -1,0 +1,31 @@
+{
+  "name": "@ct-bullet/cli",
+  "version": "0.0.18",
+  "description": "畅唐脚手架",
+  "main": "index.js",
+  "private": false,
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "author": "yuyih",
+  "license": "ISC",
+  "publishConfig": {
+    "access": "public"
+  },
+  "bin": {
+    "bul-cli": "./bin/index.js"
+  },
+  "dependencies": {
+    "copy-dir": "^1.3.0",
+    "inquirer": "^8.2.5",
+    "mustache": "4.1.0",
+    "ora": "^5.4.1",
+    "yargs": "^17.7.2"
+  },
+  "files": [
+    "bin",
+    "template",
+    "tpl",
+    "index.js"
+  ]
+}
